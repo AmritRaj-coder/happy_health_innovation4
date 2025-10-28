@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Home - Happy Health{% endblock %}
+{% block content %}
+  <section class="hero">
+    <img src="{{ url_for('static', filename='images/surgery.jpg') }}" alt="surgery" class="hero-img">
+    <div class="hero-text">
+      <h2>Medical & Surgical Solutions</h2>
+      <p>Affordable, reliable health innovations for a better tomorrow.</p>
+    </div>
+  </section>
+  <section class="cards">
+    <div class="card">
+      <h3>Device Development</h3>
+      <p>Building modern health devices.</p>
+    </div>
+    <div class="card">
+      <h3>Research</h3>
+      <p>Data-driven medical research.</p>
+    </div>
+    <div class="card">
+      <h3>Wellness</h3>
+      <p>Workshops and preventive care programs.</p>
+    </div>
+  </section>
+{% endblock %}
